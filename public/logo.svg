@@ -1,0 +1,18 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- background circle -->
+  <rect width="512" height="512" rx="128" fill="#3C2A21"/>
+
+  <!-- video frame -->
+  <rect x="128" y="150" width="256" height="170" rx="24" stroke="#F5EFE6" stroke-width="24"/>
+
+  <!-- play button -->
+  <path d="M233 203 L233 267 L280 235 Z" fill="#F5EFE6"/>
+
+  <!-- ai chat bubble -->
+  <path d="M335 255c30 0 55 22 55 50 0 16-8 30-20 39v24l-23-13c-4 1-8 1-12 1-30 0-55-22-55-51s25-50 55-50z" fill="#A27B5C"/>
+
+  <!-- timestamps dots -->
+  <circle cx="165" cy="350" r="8" fill="#F5EFE6"/>
+  <circle cx="195" cy="350" r="8" fill="#F5EFE6"/>
+  <circle cx="225" cy="350" r="8" fill="#F5EFE6"/>
+</svg>
